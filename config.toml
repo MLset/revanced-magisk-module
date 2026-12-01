@@ -3,13 +3,13 @@ parallel-jobs = 1
 
 [Duolingo]
 app-name = "Duolingo"
-patches-source = "hxreborn/morphe-patches"
-cli-source = "MorpheApp/morphe-cli"
+pkg-name = "com.duolingo"
 arch = "arm64-v8a"
-#patcher-args = """-Otype='Duolingo MAX'"""
-included-patches = "'Unlock premium' 'Unlimited RampUp timer'"
+
 apkmirror-dlurl = "https://www.apkmirror.com/apk/duolingo/"
 uptodown-dlurl = "https://duolingo.en.uptodown.com/android"
 
-#[Duolingo.patch-options]
-#"Enable Premium" = { Type = "Duolingo MAX" }
+cli-source = "MorpheApp/morphe-cli"
+patches-source = "hxreborn/morphe-patches"
+
+included-patches = "'Unlock premium' 'Unlimited RampUp timer'"
