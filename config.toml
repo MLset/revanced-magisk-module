@@ -13,4 +13,4 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/duolingo/duolingo-duolingo/"
 cli-source = "MorpheApp/morphe-cli"
 patches-source = "hxreborn/morphe-patches"
 
-included-patches = "'Unlock premium' 'Unlimited RampUp timer'"
+included-patches = "'Unlock premium' 'Unlimited RampUp time'"
